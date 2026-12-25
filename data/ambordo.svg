@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-  <!-- Ambordo: l'ingranaggio color ruggine di Rustbox con una cartella e la pallina del 90. Disegno originale. -->
+  <!-- Ambordo: l'ingranaggio color ruggine di Rustbox con una cartella e un salvagente con il 90. Disegno originale. -->
   <defs>
     <linearGradient id="ruggine" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#f08d4f"/>
@@ -25,7 +25,7 @@
     <circle cx="100" cy="42" r="1.8"/><circle cx="95" cy="36" r="1.1"/>
   </g>
   <!-- cartella della tombola -->
-  <g transform="translate(2 1) rotate(-8 58 57)">
+  <g transform="translate(-1 -3) rotate(-8 58 57)">
     <rect x="36" y="41" width="45" height="33" rx="3" fill="#ffffff" stroke="#3a1a0b" stroke-width="2.6"/>
     <g fill="#d0602a">
       <rect x="40" y="45" width="10.5" height="7"/><rect x="66.5" y="45" width="10.5" height="7"/>
@@ -37,10 +37,13 @@
       <rect x="66.5" y="54" width="10.5" height="7"/><rect x="53.2" y="63" width="10.5" height="7"/>
     </g>
   </g>
-  <!-- pallina del 90 -->
-  <circle cx="75" cy="75" r="17.5" fill="#c4531f" stroke="#3a1a0b" stroke-width="2.6"/>
-  <circle cx="75" cy="75" r="12.2" fill="#ffffff"/>
-  <g fill="none" stroke="#3a1a0b" stroke-width="2.9" stroke-linecap="round">
+  <!-- salvagente con il 90 -->
+  <circle cx="74" cy="74" r="16.4" fill="#ffffff" stroke="#ffffff" stroke-width="9.6"/>
+  <circle cx="74" cy="74" r="16.4" fill="none" stroke="#d9481c" stroke-width="9.6" stroke-dasharray="12.88 12.88" transform="rotate(22.5 74 74)"/>
+  <g fill="none" stroke="#3a1a0b" stroke-width="2.4">
+    <circle cx="74" cy="74" r="21.2"/><circle cx="74" cy="74" r="11.8"/>
+  </g>
+  <g fill="none" stroke="#3a1a0b" stroke-width="2.9" stroke-linecap="round" transform="translate(74 74) scale(0.92) translate(-75.1 -75)">
     <circle cx="70.3" cy="72.6" r="3.1"/><path d="M73.4 72.6 Q73.6 78 69.6 80.3"/>
     <ellipse cx="80" cy="75" rx="3" ry="5.4"/>
   </g>

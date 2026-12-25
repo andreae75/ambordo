@@ -1,6 +1,6 @@
 # Ambordo
 
-<img src="data/ambordo.png" width="96" alt="L'ingranaggio di Rustbox con una cartella e la pallina del 90">
+<img src="data/ambordo.png" width="96" alt="L'ingranaggio di Rustbox con una cartella e un salvagente con il 90">
 
 Crea fogli A4 di cartelle per la tombola in un PDF pronto da stampare.
 

@@ -4,21 +4,21 @@ version = 4
 
 [[package]]
 name = "ambordo-cli"
-version = "0.1.5"
+version = "0.1.6"
 dependencies = [
  "ambordo-nucleo",
 ]
 
 [[package]]
 name = "ambordo-nucleo"
-version = "0.1.5"
+version = "0.1.6"
 dependencies = [
  "rustbox",
 ]
 
 [[package]]
 name = "ambordo-winui"
-version = "0.1.5"
+version = "0.1.6"
 dependencies = [
  "rfd",
  "rustbox",
