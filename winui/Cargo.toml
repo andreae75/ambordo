@@ -1,0 +1,16 @@
+[package]
+name = "ambordo-winui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Ambordo per Windows"
+
+[[bin]]
+name = "Ambordo"
+path = "src/main.rs"
+
+[target.'cfg(windows)'.dependencies]
+rfd = "0.15"
+rustbox = { git = "https://github.com/andreae75/rustbox" }
+ambordo-nucleo = { path = "../nucleo" }
+windows-reactor = "0.100"

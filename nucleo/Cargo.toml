@@ -1,0 +1,9 @@
+[package]
+name = "ambordo-nucleo"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Il nucleo di Ambordo: le cartelle, il PDF, le impostazioni, i testi"
+
+[dependencies]
+rustbox = { git = "https://github.com/andreae75/rustbox" }
